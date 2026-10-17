@@ -1,0 +1,34 @@
+{
+  "name": "knife-duel",
+  "version": "0.1.0",
+  "description": "1v1 fast-paced 3D arcade knife duel — CrazyGames HTML5",
+  "main": "index.js",
+  "scripts": {
+    "start": "npm run dev",
+    "server": "node server/index.js",
+    "client": "vite build && vite preview --port 5173 --host",
+    "dev": "concurrently -n \"SERVER,CLIENT\" -c \"bgBlue.bold,bgMagenta.bold\" \"npm run server\" \"npm run client\"",
+    "build": "vite build",
+    "preview": "vite preview --port 5173 --host"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "peerjs": "^1.5.5",
+    "socket.io": "^4.8.4",
+    "socket.io-client": "^4.8.4",
+    "three": "^0.186.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.186.0",
+    "@vitejs/plugin-basic-ssl": "^2.3.0",
+    "concurrently": "^10.0.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.0",
+    "vite-plugin-static-copy": "^4.1.1"
+  }
+}

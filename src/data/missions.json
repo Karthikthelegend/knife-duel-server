@@ -1,0 +1,76 @@
+[
+  {
+    "id": "mission_first_blood",
+    "title": "First Blood",
+    "description": "Get your first kill.",
+    "difficulty": "easy",
+    "type": "kill_count",
+    "target": 1,
+    "reward": { "shards": 30, "xp": 150 },
+    "repeatable": false
+  },
+  {
+    "id": "mission_knife_master",
+    "title": "Knife Master",
+    "description": "Land 5 knife throws in a single match.",
+    "difficulty": "medium",
+    "type": "throw_hit",
+    "target": 5,
+    "reward": { "shards": 80, "xp": 200 }
+  },
+  {
+    "id": "mission_duelist",
+    "title": "True Duelist",
+    "description": "Win 3 matches.",
+    "difficulty": "medium",
+    "type": "match_win",
+    "target": 3,
+    "reward": { "shards": 80, "xp": 200 }
+  },
+  {
+    "id": "mission_melee_fury",
+    "title": "Melee Fury",
+    "description": "Kill an opponent with a melee slash.",
+    "difficulty": "easy",
+    "type": "melee_kill",
+    "target": 1,
+    "reward": { "shards": 30, "xp": 150 }
+  },
+  {
+    "id": "mission_arena_king",
+    "title": "Arena King",
+    "description": "Win 10 total matches.",
+    "difficulty": "hard",
+    "type": "match_win",
+    "target": 10,
+    "reward": { "shards": 200, "xp": 500 }
+  },
+  {
+    "id": "mission_ice_win",
+    "title": "Ice Cold",
+    "description": "Win a match on the Ice Arena.",
+    "difficulty": "medium",
+    "type": "win_on_map",
+    "mapId": "ice",
+    "target": 1,
+    "reward": { "shards": 80, "xp": 200 }
+  },
+  {
+    "id": "mission_speedrun",
+    "title": "Lightning Strike",
+    "description": "Win a round in under 20 seconds.",
+    "difficulty": "hard",
+    "type": "round_win_time",
+    "target": 20,
+    "reward": { "shards": 200, "xp": 400 }
+  },
+  {
+    "id": "mission_dasher",
+    "title": "Ghost Step",
+    "description": "Dash 50 times across any matches.",
+    "difficulty": "medium",
+    "type": "dash_count",
+    "target": 50,
+    "reward": { "shards": 80, "xp": 200 }
+  }
+]

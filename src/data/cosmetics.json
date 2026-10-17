@@ -1,0 +1,118 @@
+{
+  "skins": [
+    {
+      "id": "default_blade",
+      "name": "Standard Issue",
+      "rarity": "common",
+      "type": "knife_skin",
+      "description": "The classic dueling knife. Simple, effective.",
+      "color": "#aaaaaa",
+      "price": 0,
+      "unlocked": true
+    },
+    {
+      "id": "crimson_edge",
+      "name": "Crimson Edge",
+      "rarity": "rare",
+      "type": "knife_skin",
+      "description": "Forged in the fires of a thousand duels.",
+      "color": "#e53935",
+      "price": 250
+    },
+    {
+      "id": "arctic_frost",
+      "name": "Arctic Frost",
+      "rarity": "rare",
+      "type": "knife_skin",
+      "description": "As cold as the Ice Arena floor.",
+      "color": "#4fc3f7",
+      "price": 250
+    },
+    {
+      "id": "obsidian_shard",
+      "name": "Obsidian Shard",
+      "rarity": "epic",
+      "type": "knife_skin",
+      "description": "Carved from volcanic glass. Leaves a trail of shadow.",
+      "color": "#311b92",
+      "trailColor": "#9c27b0",
+      "price": 500
+    },
+    {
+      "id": "solar_flare",
+      "name": "Solar Flare",
+      "rarity": "legendary",
+      "type": "knife_skin",
+      "description": "Blazing with stellar energy. Impossible to miss.",
+      "color": "#ff6f00",
+      "trailColor": "#ffee58",
+      "glows": true,
+      "price": 1000
+    }
+  ],
+  "trails": [
+    {
+      "id": "no_trail",
+      "name": "None",
+      "rarity": "common",
+      "type": "trail",
+      "price": 0,
+      "unlocked": true
+    },
+    {
+      "id": "trail_spark",
+      "name": "Spark",
+      "rarity": "uncommon",
+      "type": "trail",
+      "color": "#ffee58",
+      "price": 100
+    },
+    {
+      "id": "trail_blood",
+      "name": "Crimson Mist",
+      "rarity": "rare",
+      "type": "trail",
+      "color": "#e53935",
+      "price": 250
+    },
+    {
+      "id": "trail_neon",
+      "name": "Neon Streak",
+      "rarity": "epic",
+      "type": "trail",
+      "color": "#00e5ff",
+      "price": 500
+    }
+  ],
+  "playerSkins": [
+    {
+      "id": "default_player",
+      "name": "Drifter",
+      "rarity": "common",
+      "type": "player_skin",
+      "description": "The streets raised you. The arena defines you.",
+      "bodyColor": "#546e7a",
+      "price": 0,
+      "unlocked": true
+    },
+    {
+      "id": "skin_shadow",
+      "name": "Shadow",
+      "rarity": "uncommon",
+      "type": "player_skin",
+      "description": "Moves in the dark. Strikes from nowhere.",
+      "bodyColor": "#212121",
+      "price": 100
+    },
+    {
+      "id": "skin_flame",
+      "name": "Inferno",
+      "rarity": "epic",
+      "type": "player_skin",
+      "description": "Burn bright. Burn fast.",
+      "bodyColor": "#bf360c",
+      "accentColor": "#ff6f00",
+      "price": 500
+    }
+  ]
+}

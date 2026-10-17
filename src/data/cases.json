@@ -1,0 +1,48 @@
+[
+  {
+    "id": "case_standard",
+    "name": "Standard Case",
+    "description": "Your first step into the arena.",
+    "price": 100,
+    "image": "case_standard",
+    "rarity": "common",
+    "pool": [
+      { "itemId": "crimson_edge",   "weight": 30 },
+      { "itemId": "arctic_frost",   "weight": 30 },
+      { "itemId": "trail_spark",    "weight": 25 },
+      { "itemId": "trail_blood",    "weight": 10 },
+      { "itemId": "obsidian_shard", "weight": 4  },
+      { "itemId": "solar_flare",    "weight": 1  }
+    ]
+  },
+  {
+    "id": "case_elite",
+    "name": "Elite Case",
+    "description": "Only the finest warriors dare open this.",
+    "price": 250,
+    "image": "case_elite",
+    "rarity": "rare",
+    "pool": [
+      { "itemId": "trail_blood",    "weight": 25 },
+      { "itemId": "trail_neon",     "weight": 20 },
+      { "itemId": "skin_shadow",    "weight": 20 },
+      { "itemId": "obsidian_shard", "weight": 20 },
+      { "itemId": "skin_flame",     "weight": 10 },
+      { "itemId": "solar_flare",    "weight": 5  }
+    ]
+  },
+  {
+    "id": "case_legendary",
+    "name": "Legendary Case",
+    "description": "Rumoured to contain items lost to time.",
+    "price": 500,
+    "image": "case_legendary",
+    "rarity": "legendary",
+    "pool": [
+      { "itemId": "obsidian_shard", "weight": 35 },
+      { "itemId": "skin_flame",     "weight": 30 },
+      { "itemId": "trail_neon",     "weight": 20 },
+      { "itemId": "solar_flare",    "weight": 15 }
+    ]
+  }
+]
