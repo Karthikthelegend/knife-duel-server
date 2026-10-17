@@ -94,17 +94,7 @@ export class MatchScene {
   // Multiplayer networking state
   private _remoteInterpolator = new NetInterpolator();
   private _netSendTimer = 0;
-  private _guestInputState: InputState = {
-    forward: false,
-    backward: false,
-    left: false,
-    right: false,
-    jump: false,
-    dash: false,
-    slide: false,
-    throwKnife: false,
-    melee: false,
-  };
+  private _guestInputState: InputState = { ...IDLE_INPUT_STATE };
   private _lastGuestInput: InputState | null = null;
   private _lastGuestLook = { yaw: 0, pitch: 0 };
   private _opponentLook = { yaw: 0, pitch: 0 };

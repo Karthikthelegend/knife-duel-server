@@ -359,6 +359,10 @@ export class NetSystem {
   private _isSearching = false;
   private _seq = 0;
 
+  public get socketId(): string | undefined {
+    return (this as any).socket?.id || (this as any)._socket?.id || (this as any).id;
+  }
+
   constructor() {
     // Proactively initialize socket connection
     this._ensureSocket();
